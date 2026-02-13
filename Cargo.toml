@@ -1,0 +1,8 @@
+[package]
+name = "keyboard-mouse"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rdev = { version = "0.5", features = ["unstable_grab"] }
+enigo = "0.2"
